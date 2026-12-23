@@ -1,0 +1,16 @@
+# Секреты и локальное окружение
+.env
+.github_token
+*.token
+
+# macOS
+.DS_Store
+AppleDouble
+._*
+
+# Временные файлы и логи
+*.log
+_tmp/
+tmp/
+__pycache__/
+node_modules/
