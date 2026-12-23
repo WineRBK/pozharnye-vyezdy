@@ -14,3 +14,6 @@ _tmp/
 tmp/
 __pycache__/
 node_modules/
+
+# Сырые выгрузки OSM (генерируются скриптами)
+data/raw/
