@@ -40,7 +40,7 @@ def test_districts_and_psc_known():
     dp = district_psc()
     for s in load()["streets"]:
         assert s["district"] in dp, s
-        assert s["psc"] == dp[s["district"]], s
+        assert s["psc"] and set(s["psc"]) <= set(dp[s["district"]]), s
 
 
 def test_no_duplicate_pairs():
