@@ -1,0 +1,27 @@
+{
+  "version": "2026-12-24",
+  "note": "Контрольные адреса для теста этапа 1. Ожидания — по OSM и общеизвестным ориентирам; при расхождении со справочником разбираться вручную.",
+  "addresses": [
+    {"name": "улица Тольятти", "districts": ["central"], "note": ""},
+    {"name": "проспект Бардина", "districts": ["central"], "note": ""},
+    {"name": "проспект Строителей", "districts": ["central"], "note": ""},
+    {"name": "улица Орджоникидзе", "districts": ["central"], "note": ""},
+    {"name": "улица ДОЗ", "districts": ["central"], "note": "посёлок ДОЗ — Центральный"},
+    {"name": "улица Ленина", "districts": ["kuznetskiy"], "note": "Кузнецк"},
+    {"name": "улица Обнорского", "districts": ["kuznetskiy"], "note": ""},
+    {"name": "Абашевская улица", "districts": ["ordzhonikidzevskiy"], "note": "Абашево"},
+    {"name": "улица Крупской", "districts": ["ordzhonikidzevskiy"], "note": ""},
+    {"name": "улица Климасенко", "districts": ["zavodskoy"], "note": ""},
+    {"name": "Горьковская улица", "districts": ["zavodskoy"], "note": ""},
+    {"name": "проспект Авиаторов", "districts": ["novoilinskiy"], "note": ""},
+    {"name": "улица Косыгина", "districts": ["novoilinskiy"], "note": ""},
+    {"name": "улица Рокоссовского", "districts": ["novoilinskiy"], "note": ""},
+    {"name": "улица Космонавтов", "districts": ["novoilinskiy"], "note": ""},
+    {"name": "улица 375 км", "districts": ["kuybyshevskiy"], "note": ""},
+    {"name": "Кирзаводская улица", "districts": ["kuybyshevskiy"], "note": ""},
+    {"name": "Зелёная улица", "districts": ["kuybyshevskiy", "kuznetskiy", "ordzhonikidzevskiy"], "note": "неоднозначная: 3 района"},
+    {"name": "проспект Курако", "districts": ["central", "kuybyshevskiy"], "note": "улица на границе районов"},
+    {"name": "улица Циолковского", "districts": ["central", "kuybyshevskiy"], "note": "улица на границе районов"},
+    {"name": "улица Новосёлов", "districts": ["novoilinskiy", "ordzhonikidzevskiy"], "note": "неоднозначная: 2 района"}
+  ]
+}
