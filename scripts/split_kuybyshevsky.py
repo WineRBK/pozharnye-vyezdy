@@ -21,7 +21,7 @@
   4) спорные остаются с двумя ПСЧ и уходят в PLAN.md «Хвосты».
 
 Вход:  data/raw/kuybyshevsky_geom.json, data/streets.json
-Выход: data/streets.json (psc у Куйбышевского — один ПСЧ или оба у спорных),
+Выход: data/kuybyshevsky_psc.json (улица -> ПСЧ; применяется в scripts/build_streets.py),
        data/kuybyshevsky_split_report.json (спорные + статистика)
 """
 import json
@@ -31,7 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 GEOM = ROOT / "data" / "raw" / "kuybyshevsky_geom.json"
-STREETS = ROOT / "data" / "streets.json"
+OUT = ROOT / "data" / "kuybyshevsky_psc.json"
 REPORT = ROOT / "data" / "kuybyshevsky_split_report.json"
 
 KUYB = ["3 ПСЧ", "8 ПСЧ"]
@@ -115,7 +115,6 @@ def nearest_pair(a_pts, b_pts):
 
 def main() -> int:
     geom = json.loads(GEOM.read_text(encoding="utf-8"))
-    streets = json.loads(STREETS.read_text(encoding="utf-8"))
 
     # --- 1. Опорные точки разделителя ---
     lm = load_points(geom, "landmarks")
@@ -176,12 +175,9 @@ def main() -> int:
             result[name] = ["8 ПСЧ"]
             stats["8 ПСЧ"] += 1
 
-    # --- 3. Обновить streets.json ---
-    for s in streets["streets"]:
-        if s["district"] == "kuybyshevskiy":
-            s["psc"] = result[s["name"]]
-    streets["version"] = "2026-12-24"
-    STREETS.write_text(json.dumps(streets, ensure_ascii=False, indent=1), encoding="utf-8")
+    # --- 3. Сохранить карту улица -> ПСЧ (её применяет scripts/build_streets.py) ---
+    OUT.write_text(json.dumps({"version": "2026-12-24", "psc": result},
+                              ensure_ascii=False, indent=1), encoding="utf-8")
 
     REPORT.write_text(json.dumps({
         "anchors": anchors,

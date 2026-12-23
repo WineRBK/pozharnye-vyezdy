@@ -64,3 +64,15 @@ def test_other_districts_untouched():
     for s in json.loads(STREETS.read_text(encoding="utf-8"))["streets"]:
         if s["district"] != "kuybyshevskiy":
             assert s["psc"] == dp[s["district"]], s
+
+
+def test_rebuild_keeps_split():
+    """Пересборка build_streets.py не должна терять разделение 3/8 ПСЧ."""
+    import subprocess
+    import sys
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_streets.py")],
+                       capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    by = {s["name"]: s["psc"] for s in kuyb()}
+    for k, v in CONTROL.items():
+        assert by.get(k) == v, (k, by.get(k))
