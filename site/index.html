@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пожарные выезды — Новокузнецк</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Кто приедет на пожар</h1>
+  <p class="lead">Введите улицу — покажем пожарную часть, район выезда и машины первого выезда.</p>
+
+  <div class="search">
+    <input id="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+           placeholder="Например: Кирова" aria-label="Улица"
+           role="combobox" aria-expanded="false" aria-controls="suggestions">
+    <ul id="suggestions" role="listbox" hidden></ul>
+  </div>
+
+  <section id="result" aria-live="polite"></section>
+
+  <footer>Демо. Данные: расписание выезда Новокузнецкого пожарно-спасательного гарнизона (версия устаревшая, будет заменена).</footer>
+</main>
+<script src="search.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

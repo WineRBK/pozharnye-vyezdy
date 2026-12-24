@@ -1,0 +1,8710 @@
+{
+ "version": "2026-12-24",
+ "generated": "2026-12-24",
+ "source": "OpenStreetMap via Overpass (scripts/recon_osm.py, scripts/recon_districts.py)",
+ "streets": [
+  {
+   "name": "1-й Андреевский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "1-й Знаменский проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "1-й Элеваторный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "1-й проезд Голубые Озёра",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "1-я Дальняя улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "1-я Крепостная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "1-я Островная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "1-я Фабричная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "1-я Фруктовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "2-й Андреевский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "2-й Элеваторный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "2-й проезд Голубые Озёра",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "2-я Дальняя улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "2-я Колыванская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "2-я Литейная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "2-я Островная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "2-я Телеутская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "3-й проезд Голубые Озёра",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "4-й проезд Голубые Озёра",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "5-й Знаменский проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "5-й проезд Голубые Озёра",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Абагурская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Абажурный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Абажурныйпереулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Абаканская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Абашевская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Абрикосовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Авангардная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Аварийная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Автодорожная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Автомобильный переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Автотранспортная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Агломератная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Адлерский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ажурный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Азиатская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Азовская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Азотная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Акмолинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Алапаевский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Алданская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Алеутская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Алмазная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Альпийская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Алюминиевая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Амазонская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Амбулаторный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Амзасский проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Амурская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Анадырская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ангарская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ангарский проезд",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ангарский проезд",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ангренский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Анжерская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Анодная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Антарктическая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Антибесская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Антоновская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Антрацитная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Апшеронский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Аральский переулок",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Арбатская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Арктический переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Армавирская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Армейский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Арочный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Арсенальский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Артельная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Архангельский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Астраханская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Асфальтовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Атбасарская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Атлантический переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Аульская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ашхабадский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Базисная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Байдаевская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Байдаевский мост",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Байдаевское шоссе",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Байдаевское шоссе",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Байкальская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бакинская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Балахнинская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Балочная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Балтийская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Балхашский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бамовский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Банковский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Барабинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Барнаульская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бастионная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Батарейная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Батумская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Безводная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Безымянная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Белградская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Беловежская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Беловский проезд",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Белогорская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Белогорский переезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Беломорская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Белорецкая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Белорецкая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Белостокская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бенгальский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бердская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Береговая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Береговая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Березовая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Берензасский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Берикульская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Берёзовая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Берёзовская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Берёзовый переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бессарабский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Библиотечный проезд",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бийская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Биробиджанский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Благовещенская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Блиновский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Богатырская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Богатырская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Болотная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Больничный переулок",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ботаническая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Братиславский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Братская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Брянская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Букетная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Букетная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Букинский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бульварный переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бунгурская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бухарский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бухтарминская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бызовское шоссе",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бызовское шоссе",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Бызовское шоссе (Ильинский мост)",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вагоностроительная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Валдайская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Варшавская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Васильковая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Васильковый переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Великорусская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Верхне-Восточная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Верхне-Редаковский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Верхняя улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Верхоянская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Весёлая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Весёлый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вечерняя улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вилюйская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Виницкий переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Виноградная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Виноградная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Виноградная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Витебская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вишнёвая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вишнёвая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вишнёвый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Владивосточная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Владимирская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Внутренняя улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Водная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Водная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Водная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Водопадная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Водопадная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Водосточный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Водоёмная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вокзальная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вокзальный проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Волгодонская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Волжская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Волоколамская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Волоколамская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Волоколамский проезд",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Волочаевская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Волховская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вольный проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Воркутинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Воронежская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Восточная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Воткинская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Всесторонняя улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Высоковольтный проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Высотная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вяземская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Вятская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гаванская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Галерейная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гвардейская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Геологическая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гжельская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гидротехническая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гидротехническая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Главный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Глухой переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Голубой лог",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Горбуновская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гористая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Горная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Горноалтайская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Горноспасательная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Горноспасательный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Горняцкая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Горская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Горьковская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гранатовый проезд",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Граневая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Граневой проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гранитная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гродненская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Грозненская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Грунтовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Грунтовый переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Грунтовый проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Грушевая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Грушевая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гужевая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Гурьевская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дагестанская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дагестанский проезд",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дальний переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Даурская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Даурский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Двинская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дворцовый переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Депутатская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Джамбульская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дизельная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Динамитная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Динамовская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Динамовский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Днепровская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Днестровская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дозовская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дозорная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Доменная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Донбасская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Донецкая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дорожная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дорстроевская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дружная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Дунайская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Елабужская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Еланьская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Еланьская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ельцовская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Емельяновская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Енисейский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ереванская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Есауловское шоссе",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Есаульский тупик",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Жасминная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Жасминная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Железноводская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Железнодорожная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Железнодорожная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Житомирский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Жёлтый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Заводская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Заводское шоссе",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Заволжская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Загородная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Загорская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Загорский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зайсанский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Заливная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Западная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Запорожская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Запсибовский мост",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Запсибовский мост",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Заречная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Защитная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Защитный проезд",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Звёздный переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зеленая (СНТ Приозерное)",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зеленая (СНТ Приозерное)",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зеленогорская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зелёная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зелёная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зелёная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зелёный проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Земная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зенковская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зеравшанский проезд",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зеркальный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Златоустовский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Знаменская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зыряновская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Зыряновский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ивановский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ивовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Игарская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ижевский проезд",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Измайловская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ильинка — Степной",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ильинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ильинское шоссе",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ильинское шоссе",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ильменская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Индустриальный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Инженерный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Инициативная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Иногородний переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Инская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Интернатная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Иркутская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Иртышская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Искитимская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Испирская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Итатская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кабардинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кавказская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кавказский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Казацкий переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Казбекская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каирская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Калачёвская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Калачёвская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Календарная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Календарный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Калининградская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Калининградский проезд",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Калиновская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Калужская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каменогорский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каменский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Камчатская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Камышовая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кандолепская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Капитальная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Карагандинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каракульская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каракумский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Карельская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Карпатская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Картасская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Карусельная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Карьерная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Карьерная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Карьерная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каскадная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каспийский переулок",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каховская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каширская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Каштановый проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кедровый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кемеровская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Керамический переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Керченский переулок",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кинопрокатная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кирзаводская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кирпичная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кирская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Киселёвская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Киселёвский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кисловодская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кленовый переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Климовская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Клубная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Клубничная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Клубничный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Клюквенная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ключевая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ключевая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ковровская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кокандский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Коломенская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Колпашевская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Колхозный проезд",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Колыванская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кольская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кольцевая улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кольцо на Хлебозаводе",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кольцо на Хлебозаводе",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Комендантская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Коммунальная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кондомская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кондомский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кондомское шоссе",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кондомское шоссе",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Конечная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кооперативная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Копровый переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Космическая улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Космическое шоссе",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Косогорная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Косыгина улица",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крайний переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крайняя улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крамаюрская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крамаюрский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Красная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Красноводская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Краснодарский проезд",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кременчугская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кремлёвская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крепостной проезд",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крестьянская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крестьянский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кривая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кривой переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кронштадтская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крохотная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крутая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Крутоярская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кубинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кузбасская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кузедеевская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кузнецкий мост",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кузнецкий мост",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кузнецкий переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кузнецкое шоссе",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кузнецкое шоссе",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кузнецкстроевский проспект",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Куликовская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кулундинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Курганская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Курейная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Курортный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Курская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кустарная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Кустовая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лавная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лагерная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ладожская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лазовая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лазурная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лазурная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лебединская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ленинабадский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ленинаканская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ленинградская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ленский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лесная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лесная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лесогорная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лесозаводская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лесостепная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ливинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Линейная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Линейный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Липовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Листвяги — Апанас",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Листвянская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Листвянский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Листвянское шоссе",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Литейная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Литовская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Логовая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Логовой переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Локомотивная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Луганская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Луговая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Луговая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Луговая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лунный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лыжероллерная трасса",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Лыжная трасса",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Львовская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Магаданская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Магистральная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Магнитогорская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Магнитогорский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Майкопская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Майская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Майская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Майская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Макеевская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Малаховский переулок",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Малая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Малая улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Малиновая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Малоэтажная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мариупольская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Маркшейдерская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мартеновская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мартеновский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Машиностроительная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мебельная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Медицинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Междуреченская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мексиканский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мелькомбинатовский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Механический проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Минская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Миргородская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мирная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Можайская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Молдавская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Молодёжная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Монтажная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Морской переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Москворецкая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Московская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мостовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Моховая улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мраморная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Музейная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мундыбашская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Мурманская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Муромский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Набережная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Набережная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Нагорная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Нагорный переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Народная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Нарымская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Насосная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Неапольская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Неапольский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Незнамовский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Неманская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Нижнепролетарская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Нижняя улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Никитинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Никитинский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Николаевская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Нильская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новобайдаевская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новогодний переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новогодняя улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новокузнецк — Красулино",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новокузнецк — Пушкино",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новокузнецкая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новороссийская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новосибирская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Новый переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ногинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ноградская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Норильская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Областной проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Обогатительная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Оборотная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Образцовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Обская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Обход г. Новокузнецка",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Овальная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Овражная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Огородная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Огородный переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Одесская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Одесский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Озерная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Озёрная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Озёрная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Окружной переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Окский переулок",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Октябрьская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Октябрьский проспект",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Октябрьский проспект",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Олимпийская улица",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ольховая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Онежская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Оперативная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Орехово-Зуевская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ореховый переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Оршанская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Осенняя улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Острогорская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Отдалённая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Откосный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Отражательная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Офицерская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Памирская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Панельная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Панорамная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Параллельная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Парк",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Парковая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Паровозная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пензенский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Перекопная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Перелесская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Перелесский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Песцовый переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Петрозаводская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Петропавловская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Печная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Печёрская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пешеходная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пинская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пионерский проспект",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пионерский проспект",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пирамидная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Планетарная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Планетарный проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Планетрная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Плановая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Плац",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Плоскогорный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Плунжерная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Погрузочная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Подгорная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Подкаменная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Подольская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Подъёмная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пойменное шоссе",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Покровская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Полевая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Полесская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Полигонная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Полосухино",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Полоцкая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Полярная",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Полярный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Посевная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Поселковая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Поссоветская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пражский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Предмостная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Прибрежная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Привольная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Придорожная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Придорожная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Приишимская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Притомская Нива улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Притомская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Притомское шоссе",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Производственная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Производственный проезд",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Прокатная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Прокопьевск — Новокузнецк",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Прокопьевский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пролетарская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Промстроевская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Промышленная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Проспект Строителей",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Простой переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Просторная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Проточный проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Профессиональная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Прудовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Псковская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пунктирная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Пятигорская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рабочая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рабочая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рабочий проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Радужная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Разрезная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Райсоветская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ракетный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ракитная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ракитная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ранетная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рассветная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Революционная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Редутная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Резервный проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рейдовая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рельефная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рельсовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рельсовый переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Речная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Речная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ржевская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ровный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Родниковый проезд",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ромашковая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ростовская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рощинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ртутная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рубиновый переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рубцовская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рудничная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рудничный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рудокопровая улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рудокопровая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Русинский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рыбачья улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рыночный проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рябиновая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Рябиновый переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "СНТ Медик",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Садгородская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Садовая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Садовая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Садопарковая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Салаирская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сальская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Самаркандская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Самарская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Саранская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сарбайская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сахалинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сборная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Свердловская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Светлая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Светлая улица",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "Светлая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Севастопольская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Северная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Северное шоссе",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Селекционная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сенокосная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Серпуховская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сестрорецкий переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сибирская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сибирский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сивашская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сивашская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Силикатная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Симферопольская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Скоростная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Славгородская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Славянская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Слесарная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Смоленская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Снежная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Совокупный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Согровый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Соколовская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Солдатская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Соликамская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Солнечная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Солнечная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Солнечный бульвар",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Солтонская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сопочная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сопочный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сосновая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сосновская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Спасская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Спасский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сплавная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Спортивная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Средняя улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ставропольская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Стадионная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Стадионный проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Станционная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Старательский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Старая дорога, а теперь тропа",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Старо-Кузнецкое шоссе",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Староостровская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Стартовая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Стахановская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Стволовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Степная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Степной переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Столбовая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Стрелочная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Стрелочный тупик",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Строительная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Строительный тупик",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Студенческая улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Суданская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Суздальская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сухумский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сызранская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Сызраньская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Таганрогская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Таежная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тайгинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тайлепский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Таймырская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тайшетский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Таллинская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тальниковая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тальниковая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тамбовская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Таргайская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Татарская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Татищевский переулок",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ташкентская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Таштагольская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Таёжная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тбилисская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тверская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Театральный проезд",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Театральный проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Телеутская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Телецкий переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тенистая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Терновая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тернопольская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Терриконная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Терсинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Техническая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Технический проезд",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Технологическая дорога ЭРЦ",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Технологичка вдоль ЖД",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Технологичка вдоль ЖД",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тихий переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тихоокеанская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тобольская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тогульский переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Томский проезд",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Томь-Усинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Топкинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Топографический переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тополевая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Торговый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Торцевой переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тракторная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Трамвайная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Транспортная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Транспортная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Трестовский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Трубопроводная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Трудармейская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Трудовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Трудовой переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тульская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тульский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тунгусская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тупиковый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Туристская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Туркменская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тушинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тушинский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тюльпановая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Тюменская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Угольная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Угольная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ударный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Удмуртская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Узбекистанская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Узбекистанский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Уклонный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Украинская улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Улица Зыряновская",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Улица Кривой рог",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Улица Разведчиков",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Улица Уфимская",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ульяновский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Уральская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Урановая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Урюпинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Урюпинский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Усинская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Успенская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Уссурийская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Учительская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Уютная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Фабричная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Фастовский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ферганская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ферросплавный проезд",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Фесковская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Фестивальная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Финский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Фронтальный переулок",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Фруктовая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Хабаровская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Хабаровский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Хасанская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Херсонская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Херсонский проезд",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Хлебозаводская улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Холмовая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Хребтовый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Цветочная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Цветочная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Цветочный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Целинная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Целинный проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Центральная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Центральная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Цимлянская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чановская",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чановская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чановский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Челябинская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Черепановская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Череповецкая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Черкасская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Черниговский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Черногорская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Черноморская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Черёмуховая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Черёмуховая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чистые пруды улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Читинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Читинский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чуйская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чукотская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чулымская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чумышская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Чёрная речка",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шадринский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шамотная улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шатровая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шатуровская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шахтинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шахтостроевская улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шахтостроительный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шебелинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Широкая улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Школьный переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шория",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шорский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шоссейная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шпальная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Штольная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Штрековая улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шумный переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Шушталепская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Щедрухинский проезд",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Щербаковская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Экскаваторная улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Электролизная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Эльтонская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Эстакадная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Юбилейная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Южная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "Южная улица",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "Южная улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Юргинская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "Яблоневая улица",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Яблоневый переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Якутская улица",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ялтинский переулок",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Яминский проезд",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "Январский переулок",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ярославская улица",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "Ясная улица",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "автотрек",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "бульвар 35-летия Победы",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "к Гидрошахта",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "к Гидрошахта",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "кратчайшая дорога",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "на Абагурский",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок 40 лет Октября",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Бабушкина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Гончарова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Золотой Рог",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Котовского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Кулакова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Левашова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Ломоносова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Невельского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Пархоменко",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Серова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Чернышевского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Черского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "переулок Шестакова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "площадь Общественных мероприятий",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "площадь Побед",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Буркацкого",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Володарского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Глазунова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Дарвина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Державина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Заслонова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Казарновского",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Коммунаров",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Куприна",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Курбатова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Лобачевского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Малышей",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Менжинского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Равенства",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Сталеваров",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Флеровского",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "проезд Чекистов",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Авиаторов",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Архитекторов",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Бардина",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Дружбы",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Дружбы",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Ермакова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Курако",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Курако",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Металлургов",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Мира",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Советской Армии",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Строителей",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Шахтёров",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "проспект Энтузиастов",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 1 Мая",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 1-я Семилетка",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 11-й Гвардейской Армии",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 25 лет Октября",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 375 км",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 40 лет ВЛКСМ",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 40 лет Октября",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 40 лет Победы",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица 9 Января",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Абагуровская",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Аврора",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Айвазовского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Бабушкина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Багратиона",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Балакирева",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Балочный тупик",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Батюшкова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Баумана",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Белана",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Белинского",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Берёзовая Роща",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Бестужева",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Богдана Хмельницкого",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Бородино",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Братьев Гаденовых",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Братьев Сизых",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Бугарева",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ватутина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Вахтангова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Верхне-Редаково",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Веры Соломиной",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Весёлая Горка",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Виктора Петрова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Вологодского",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Володарского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Вольный Юпитер",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Воробьёва",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Воровского",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Гайдара",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Гаршина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Герасименко",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Герцена",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Глинки",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Гончарова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Грдины",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Грибоедова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Громовой",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица ДОЗ",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Дарвина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Даргомыжского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Дачный городок",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Дежнёва",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Декабристов",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Демьяна Бедного",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица День Шахтёра",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Дзержинского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Димитрова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Димитрова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Добролюбова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Доватора",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Довженко",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Достоевского",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Дружинина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Дузенко",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Екимова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ермака",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Есенина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Жданова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Жени Стожкова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Жуковского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Забойщиков",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Запсибовцев",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Звездова",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Зелёная Горка",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Земнухова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Зои Космодемьянской",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Калинина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Камышова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Карбышева",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Карла Либкнехта",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Карла Маркса",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кармелюка",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кассиора",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кирова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кирова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Клары Цеткин",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Климасенко",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Клименко",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ковалевской",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Коккинаки",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кольцова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кольчугина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Коммунарка",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Конева",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Короленко",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Космонавтов",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Косыгина",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Котовского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Крамского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Красилова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кривоносова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Крупской",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Крылова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кузнецова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Куйбышева",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Куйбышева",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кутузова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Кутузова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Куюкова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Лазарева",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Лазо",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Лазо",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Латугина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Лаушкина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Левашова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Левитана",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ленина",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Лермонтова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Лизы Чайкиной",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ломоносова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Луначарского",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Макаренко",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Мамонтова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Марии Расковой",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Марс",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Матросова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Маяковского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Менделеева",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Менжинского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Метелкина",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Механизаторов",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Мечта",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Мичурина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Мичурина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Мориса Тореза",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Нахимова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Невского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Некрасова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Некрасова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Немировича-Данченко",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Николая Островского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Николая Руднева",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Новаторов",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ново-Горбуново",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Новостройка",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Новосёлов",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Новосёлов",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Новый Юпитер",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Обнорского",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Олеко Дундича",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Орджоникидзе",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Орлова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Осинники",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Осипенко",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Осьмухина",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Павлова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Павловского",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Панфилова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Парижской Коммуны",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Партизана Железняка",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Пархоменко",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Первостроителей",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Пестеля",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Петракова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Пирогова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Победы",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Погодина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Пожарского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Покрышкина",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Полосухина",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Попова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Потанина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Пржевальского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Путейцев",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Путейцев",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Пушкина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Радищева",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Раевского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Разведчиков",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Редаковский подъем",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Рихарда Зорге",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Рожковой",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Розы Люксембург",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Рокоссовского",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ромашка",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ромашка",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Руставели",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Рылеева",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Рябоконева",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Салтыкова-Щедрина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сафонова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Свердлова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Светлая",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Седова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Семашко",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Серафимовича",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Серова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сеченова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сибиряков-Гвардейцев",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Смирнова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Соревнования",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сосновый лог",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Спартака",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сталеплавильщиков",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Стальского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Станиславского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Суворова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сумского",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сурикова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сусанина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сухая Речка",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Сухой Лог",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Талдыкина",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Теш-Лог",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Тимирязева",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Толбухина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Толмачёва",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Тольятти",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Точилино",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Тренева",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Тузовского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Тупик 3 км",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Тургенева",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Тюленина",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ударников",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Урицкого",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ухтомского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ушакова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ушинского",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ферросплавщиков",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Филиппова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Фонвизина",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Франкфурта",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Фрунзе",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Фурманова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Химиков",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Хитарова",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Циолковского",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Циолковского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ",
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чаадаева",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чайковского",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чапаева",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чаплыгина",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чекалина",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Челюскина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Черемнова",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чернышова",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Черняховского",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чехова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чкалова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Чёрная Речка",
+   "district": "zavodskoy",
+   "psc": [
+    "13 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Шаумяна",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "8 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Шахтёрской Славы",
+   "district": "novoilinskiy",
+   "psc": [
+    "5 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Шевцовой",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Шолохова",
+   "district": "ordzhonikidzevskiy",
+   "psc": [
+    "4 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Шункова",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Щепкина",
+   "district": "kuznetskiy",
+   "psc": [
+    "2 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Щетинкина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Щорса",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Энгельса",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Юдина",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ясная Поляна",
+   "district": "central",
+   "psc": [
+    "1 ПСЧ"
+   ]
+  },
+  {
+   "name": "улица Ясная Поляна",
+   "district": "kuybyshevskiy",
+   "psc": [
+    "3 ПСЧ"
+   ]
+  }
+ ]
+}
