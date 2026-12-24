@@ -19,7 +19,7 @@ pozharnye-vyezdy/
 │   │   ├── schedule_raw.txt Расписание выезда (извлечено из .doc, с маркерами ячеек)
 │   │   └── boundaries.txt  Приложение №4 — границы районов (извлечено из .doc)
 │   └── (позже) streets.json, districts.json, dispatch.json — справочники для сайта
-└── site/                   (позже) index.html, style.css, app.js
+└── docs/                   статика для GitHub Pages: index.html, style.css, search.js, app.js, data/
 ```
 
 ## Как это работает (замысел)

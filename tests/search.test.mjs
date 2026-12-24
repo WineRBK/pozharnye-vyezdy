@@ -5,7 +5,7 @@ import { createRequire } from "node:module";
 import fs from "node:fs";
 
 const require = createRequire(import.meta.url);
-const FireSearch = require("../site/search.js");
+const FireSearch = require("../docs/search.js");
 const streets = JSON.parse(fs.readFileSync(new URL("../data/streets.json", import.meta.url))).streets;
 const districts = JSON.parse(fs.readFileSync(new URL("../data/districts.json", import.meta.url))).districts;
 const index = FireSearch.buildIndex(streets);
