@@ -69,3 +69,42 @@ test("у каждой подсказки есть district и psc", () => {
     }
   }
 });
+
+test("parseQuery: улица + дом", () => {
+  assert.deepEqual(FireSearch.parseQuery("Кирова 25"), { street: "кирова", house: 25 });
+  assert.deepEqual(FireSearch.parseQuery("Кирова, д. 25"), { street: "кирова", house: 25 });
+  assert.deepEqual(FireSearch.parseQuery("Октябрьский 12"), { street: "октябрьский", house: 12 });
+  assert.equal(FireSearch.parseQuery("улица 375 км").house, null);
+  assert.equal(FireSearch.parseQuery("375").house, null);
+  assert.deepEqual(FireSearch.parseQuery("Кирова 25а"), { street: "кирова", house: 25 });
+});
+
+test("поиск «Кирова 25» находит улицу Кирова", () => {
+  assert.ok(names("Кирова 25").includes("улица Кирова"));
+  assert.ok(names("Кирова, д. 25").includes("улица Кирова"));
+});
+
+test("houseMatch: чёт/нечёт и диапазоны", () => {
+  const parityRule = { ranges: [
+    { parity: "even", district: "central", psc: ["1 ПСЧ"] },
+    { parity: "odd", district: "kuybyshevskiy", psc: ["3 ПСЧ"] },
+  ]};
+  assert.deepEqual(FireSearch.houseMatch(parityRule, 12), { district: "central", psc: ["1 ПСЧ"] });
+  assert.deepEqual(FireSearch.houseMatch(parityRule, 13), { district: "kuybyshevskiy", psc: ["3 ПСЧ"] });
+  const rangeRule = { ranges: [
+    { from: 1, to: 60, district: "central", psc: ["1 ПСЧ"] },
+    { from: 62, to: 90, district: "kuybyshevskiy", psc: ["3 ПСЧ"] },
+  ]};
+  assert.equal(FireSearch.houseMatch(rangeRule, 60).district, "central");
+  assert.equal(FireSearch.houseMatch(rangeRule, 62).district, "kuybyshevskiy");
+  assert.equal(FireSearch.houseMatch(rangeRule, 61), null);
+  assert.equal(FireSearch.houseMatch(null, 5), null);
+});
+
+test("правила из house_rules.json применимы к улицам справочника", () => {
+  const rules = JSON.parse(fs.readFileSync(new URL("../data/house_rules.json", import.meta.url))).rules;
+  for (const [name, rule] of Object.entries(rules)) {
+    assert.ok(item(name), name);
+    for (const r of rule.ranges) assert.ok(r.district && Array.isArray(r.psc));
+  }
+});

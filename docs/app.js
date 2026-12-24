@@ -6,6 +6,7 @@
     index: null,       // справочник улиц для поиска
     districts: {},     // id района -> объект района
     dispatch: {},      // id района -> [{psc, parts}]
+    rules: {},         // улица -> правило по дому {kind, ranges}
     items: [],         // текущие подсказки
     active: -1
   };
@@ -103,14 +104,34 @@
     return html;
   }
 
-  function pick(item) {
-    input.value = item.name;
-    list.hidden = true;
-    input.setAttribute("aria-expanded", "false");
-    state.items = [];
-    state.active = -1;
+  // текст правила по дому: «чётные дома → Центральный · 1 ПСЧ; нечётные → …»
+  function ruleText(rule) {
+    return (rule.ranges || []).map(function (r) {
+      var who = districtShort(r.district) + " · " + r.psc.join(" / ");
+      if (r.parity === "even") return "чётные дома → " + who;
+      if (r.parity === "odd") return "нечётные дома → " + who;
+      if (r.from != null && r.to != null) return "дома " + r.from + "–" + r.to + " → " + who;
+      if (r.from != null) return "дома с " + r.from + " → " + who;
+      if (r.to != null) return "дома до " + r.to + " → " + who;
+      return who;
+    }).join("; ");
+  }
 
+  function renderResult(item, house) {
+    var rule = state.rules[item.name];
     var html = "";
+    if (house != null && rule) {
+      var m = FireSearch.houseMatch(rule, house);
+      if (m) {
+        html += cardHtml(item.name + ", " + house, { district: m.district, psc: m.psc });
+        html += '<p class="more">Правило по дому: ' + esc(ruleText(rule)) + '.</p>';
+        result.innerHTML = html;
+        return;
+      }
+      html += '<p class="more">Дом ' + esc(house) + ' не подошёл ни под одно правило — показываем все варианты.</p>';
+    } else if (rule && house == null) {
+      html += '<p class="more">Номер дома влияет на результат: ' + esc(ruleText(rule)) + '. Укажите номер дома.</p>';
+    }
     if (item.entries.length > 1) {
       html += '<p class="more">Улица встречается в нескольких районах — вот все варианты:</p>';
     }
@@ -120,14 +141,30 @@
     result.innerHTML = html;
   }
 
+  function pick(item) {
+    var house = FireSearch.parseQuery(input.value).house;
+    input.value = item.name + (house != null ? " " + house : "");
+    list.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+    state.items = [];
+    state.active = -1;
+    renderResult(item, house);
+  }
+
   function notFound() {
     result.innerHTML = '<p class="notfound">Улица не найдена. Проверьте написание или начните вводить название заново.</p>';
   }
 
   function onInput() {
     var q = input.value;
+    var pq = FireSearch.parseQuery(q);
     state.items = FireSearch.search(state.index, q, 8);
     state.active = state.items.length ? 0 : -1;
+    // «Кирова 25»: улица нашлась одна и есть номер дома — сразу результат
+    if (pq.house != null && state.items.length === 1) {
+      pick(state.items[0]);
+      return;
+    }
     if (q.trim() && !state.items.length) {
       renderSuggestions();
       notFound();
@@ -166,12 +203,14 @@
   Promise.all([
     loadJson("data/streets.json"),
     loadJson("data/districts.json"),
-    loadJson("data/dispatch.json")
+    loadJson("data/dispatch.json"),
+    loadJson("data/house_rules.json")
   ]).then(function (res) {
-    var streets = res[0], districts = res[1], dispatch = res[2];
+    var streets = res[0], districts = res[1], dispatch = res[2], rules = res[3];
     state.index = FireSearch.buildIndex(streets.streets);
     districts.districts.forEach(function (d) { state.districts[d.id] = d; });
     state.dispatch = dispatch.districts;
+    state.rules = rules.rules || {};
     input.disabled = false;
   }).catch(function (e) {
     result.innerHTML = '<p class="notfound">Не удалось загрузить справочники: ' + esc(e.message) + '</p>';

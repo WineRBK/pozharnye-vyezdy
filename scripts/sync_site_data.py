@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = ["streets.json", "districts.json", "dispatch.json"]
+FILES = ["streets.json", "districts.json", "dispatch.json", "house_rules.json"]
 
 
 def main() -> int:

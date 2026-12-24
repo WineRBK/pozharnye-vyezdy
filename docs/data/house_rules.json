@@ -1,0 +1,92 @@
+{
+ "version": "2026-12-24",
+ "source": "черновик по домам OSM + полигоны районов OSM (на подтверждении у клиента)",
+ "rules": {
+  "Карьерная улица": {
+   "kind": "ranges",
+   "ranges": [
+    {
+     "from": 1,
+     "to": 2,
+     "district": "kuybyshevskiy",
+     "psc": [
+      "8 ПСЧ"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 110,
+     "district": "central",
+     "psc": [
+      "1 ПСЧ"
+     ]
+    }
+   ],
+   "source": "OSM-черновик"
+  },
+  "Малая улица": {
+   "kind": "ranges",
+   "ranges": [
+    {
+     "from": 1,
+     "to": 9,
+     "district": "zavodskoy",
+     "psc": [
+      "13 ПСЧ"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 18,
+     "district": "kuznetskiy",
+     "psc": [
+      "2 ПСЧ"
+     ]
+    }
+   ],
+   "source": "OSM-черновик"
+  },
+  "проспект Курако": {
+   "kind": "parity",
+   "ranges": [
+    {
+     "parity": "even",
+     "district": "central",
+     "psc": [
+      "1 ПСЧ"
+     ]
+    },
+    {
+     "parity": "odd",
+     "district": "kuybyshevskiy",
+     "psc": [
+      "3 ПСЧ"
+     ]
+    }
+   ],
+   "source": "OSM-черновик"
+  },
+  "улица Кутузова": {
+   "kind": "ranges",
+   "ranges": [
+    {
+     "from": 1,
+     "to": 60,
+     "district": "central",
+     "psc": [
+      "1 ПСЧ"
+     ]
+    },
+    {
+     "from": 62,
+     "to": 90,
+     "district": "kuybyshevskiy",
+     "psc": [
+      "3 ПСЧ"
+     ]
+    }
+   ],
+   "source": "OSM-черновик"
+  }
+ }
+}

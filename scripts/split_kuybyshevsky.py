@@ -175,6 +175,14 @@ def main() -> int:
             result[name] = ["8 ПСЧ"]
             stats["8 ПСЧ"] += 1
 
+    # Улицы-границы (по ним проходит северная граница 3 ПСЧ, Приложение №4) — их
+    # Куйбышевская часть относится к 3 ПСЧ (не спорные)
+    for nm in CHAIN:
+        if nm in result:
+            result[nm] = ["3 ПСЧ"]
+            stats["3 ПСЧ"] += 1
+            sports = [x for x in sports if x["name"] != nm]
+
     # --- 3. Сохранить карту улица -> ПСЧ (её применяет scripts/build_streets.py) ---
     OUT.write_text(json.dumps({"version": "2026-12-24", "psc": result},
                               ensure_ascii=False, indent=1), encoding="utf-8")

@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "docs"
-DATA_FILES = ["streets.json", "districts.json", "dispatch.json"]
+DATA_FILES = ["streets.json", "districts.json", "dispatch.json", "house_rules.json"]
 
 
 def md5(p):

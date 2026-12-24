@@ -56,9 +56,35 @@
     return score;
   }
 
+  // «Кирова 25» -> {street: "кирова", house: 25}; «улица 375 км» -> {street: "улица 375 км", house: null}
+  function parseQuery(query) {
+    var t = tokens(query);
+    var house = null;
+    if (t.length >= 2) {
+      var m = /^(\d+)([а-яa-z]|\/\d+)?$/.exec(t[t.length - 1]);
+      if (m) { house = parseInt(m[1], 10); t = t.slice(0, -1); }
+    }
+    t = t.filter(function (x) { return x !== "д" && x !== "дом"; });
+    return { street: t.join(" "), house: house };
+  }
+
+  // правило улицы + номер дома -> {district, psc} или null
+  function houseMatch(rule, house) {
+    if (!rule || !rule.ranges || house == null) return null;
+    for (var i = 0; i < rule.ranges.length; i++) {
+      var r = rule.ranges[i];
+      if (r.parity === "even" && house % 2 !== 0) continue;
+      if (r.parity === "odd" && house % 2 !== 1) continue;
+      if (r.from != null && house < r.from) continue;
+      if (r.to != null && house > r.to) continue;
+      return { district: r.district, psc: r.psc };
+    }
+    return null;
+  }
+
   function search(index, query, limit) {
     limit = limit || 8;
-    var q = tokens(query);
+    var q = tokens(parseQuery(query).street);
     if (!q.length) return [];
     var res = [];
     index.forEach(function (it) {
@@ -71,5 +97,6 @@
     return res.slice(0, limit).map(function (r) { return r.item; });
   }
 
-  return { normalize: normalize, tokens: tokens, buildIndex: buildIndex, search: search };
+  return { normalize: normalize, tokens: tokens, buildIndex: buildIndex, search: search,
+           parseQuery: parseQuery, houseMatch: houseMatch };
 });
