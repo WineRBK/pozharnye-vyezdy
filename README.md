@@ -42,3 +42,11 @@ pozharnye-vyezdy/
 - Чужие секреты — только в `.env` / `.github_token` (в `.gitignore`), в чат и в git не попадают.
 - Имена файлов — латиницей.
 - Решения — в `DECISIONS.md`.
+
+## Пересборка данных (правило E)
+
+- `python3 scripts/rebuild_all.py` — скачать сырьё из OSM (`data/raw/`, в git не хранится) и пересобрать все справочники: `streets.json`, `kuybyshevsky_psc.json`, `dispatch.json`, `house_rules.json`, затем валидация и копия в `docs/data/`.
+- `python3 scripts/rebuild_all.py --no-fetch` — то же, но из уже скачанного `data/raw/`.
+- Схемы файлов данных: `data/schema/*.schema.json`; валидатор: `python3 scripts/validate_data.py` (запускается в `rebuild_all.py` и в pytest).
+- В каждом файле данных есть `version` и `date`.
+- Тесты: `uv run --with pytest pytest -q` и `node --test tests/search.test.mjs`.

@@ -107,6 +107,7 @@ def main() -> int:
 
     out = {
         "version": VERSION,
+        "date": VERSION,
         "source": "data/reference/schedule_raw.txt (расписание выезда — УСТАРЕВШЕЕ, будет заменено)",
         "note": "ранг №1 (первый выезд); остальные ранги №1-бис…№5 в демо не выгружаются",
         "districts": {

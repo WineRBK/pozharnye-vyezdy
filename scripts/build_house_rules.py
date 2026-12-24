@@ -148,6 +148,7 @@ def main() -> int:
 
     OUT.write_text(json.dumps({
         "version": VERSION,
+        "date": VERSION,
         "source": "черновик по домам OSM + полигоны районов OSM (на подтверждении у клиента)",
         "rules": rules,
     }, ensure_ascii=False, indent=1), encoding="utf-8")

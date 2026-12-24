@@ -1,5 +1,6 @@
 {
  "version": "2026-12-24",
+ "date": "2026-12-24",
  "generated": "2026-12-24",
  "source": "OpenStreetMap via Overpass (scripts/recon_osm.py, scripts/recon_districts.py)",
  "streets": [

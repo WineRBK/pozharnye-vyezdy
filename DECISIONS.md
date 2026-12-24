@@ -68,3 +68,10 @@
 ## 2026-12-24 (дополнения к циклу)
 
 - **D-026. Приняты правила A–E**: A — баг только через red→green (падающий тест сначала); B — data-first (справочники + контрольная выборка 15–20 адресов / 8–10 блоков до кода страницы); C — у файлов данных JSON-схема + валидатор, прогон после сборки и в pytest; D — стоп-лист (`data/reference/`, `.env`, `.github_token`, конфиги) без спроса не трогать, минимальный дифф, 3 попытки на ошибку → стоп и отчёт; E — сборка данных воспроизводима скриптами из git (raw не в git), в файлах данных `version` и `date`.
+
+## 2026-12-24 (этап 6 — соответствие правилам C и E)
+
+- **D-027. Схемы и валидатор данных**: `data/schema/*.schema.json` (6 файлов: streets, districts, dispatch, house_rules, kuybyshevsky_psc, control_addresses), валидатор `scripts/validate_data.py` (мини-валидатор JSON Schema на stdlib: type/required/properties/additionalProperties/items/enum/minItems/minLength/pattern/minimum). Тест red→green: сначала падал (схем нет), потом зелёный; тест на «плохие» данные (district=narnia, пустой psc, нет date) ловит ошибки.
+- **D-028. `version` + `date` во всех файлах данных** (сборщики пишут date, ручные файлы districts/control_addresses дополнены).
+- **D-029. Единая пересборка**: `scripts/rebuild_all.py` (fetch → build → validate → sync), `--no-fetch` — из `data/raw`. Тест `tests/test_rebuild.py`: два прогона `--no-fetch` дают одинаковые sha256 всех файлов данных.
+- Итог: pytest 39, node 13.

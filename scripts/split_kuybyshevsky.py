@@ -184,7 +184,7 @@ def main() -> int:
             sports = [x for x in sports if x["name"] != nm]
 
     # --- 3. Сохранить карту улица -> ПСЧ (её применяет scripts/build_streets.py) ---
-    OUT.write_text(json.dumps({"version": "2026-12-24", "psc": result},
+    OUT.write_text(json.dumps({"version": "2026-12-24", "date": "2026-12-24", "psc": result},
                               ensure_ascii=False, indent=1), encoding="utf-8")
 
     REPORT.write_text(json.dumps({

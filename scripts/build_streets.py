@@ -45,6 +45,7 @@ def main() -> int:
     streets.sort(key=lambda s: (s["name"], s["district"]))
     out = {
         "version": VERSION,
+        "date": VERSION,
         "generated": VERSION,
         "source": "OpenStreetMap via Overpass (scripts/recon_osm.py, scripts/recon_districts.py)",
         "streets": streets,
