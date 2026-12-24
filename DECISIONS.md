@@ -55,3 +55,5 @@
 
 - **D-020. Папка сайта переименована `site/` → `docs/`**: GitHub Pages «Deploy from a branch» отдаёт только `/` (root) или `/docs`; выбрали `/docs` (Pages: main, /docs).
 - **D-021. Токен не может включить Pages через API (403)** — Pages включается в UI: Settings → Pages → Deploy from a branch → main → /docs → Save.
+
+- **D-022. Сайт опубликован:** https://winerbk.github.io/pozharnye-vyezdy/ (Pages: main, /docs, build_type legacy). Проверка `scripts/check_pages.py` → OK: страница 200 + `id="q"`, search.js 200, data/*.json 200 и размеры совпадают. Обновление: `sync_site_data.py` → commit → push → Pages пересобирает сам.
